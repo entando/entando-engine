@@ -27,8 +27,8 @@
     </organization>
     <repositories>
         <repository>
-            <id>nexus-jx</id>
-            <url>https://nexus-jx.apps.serv.run/repository/maven-releases/</url>
+            <id>nexus-entando</id>
+            <url>https://dependencies.entando.org/repository/maven-releases/</url>
             <releases>
                 <enabled>true</enabled>
             </releases>
