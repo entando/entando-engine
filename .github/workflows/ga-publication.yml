@@ -26,6 +26,8 @@ jobs:
   # GA PUBLICATION
 
   ga-publish:
+    # Optional job: runs only if the repository variable GA_PUBLISH_ENABLED is set to "true" (missing => skipped)
+    if: ${{ vars.GA_PUBLISH_ENABLED == 'true' }}
     env:
       ENTANDO_OPT_MAVEN_REPO_GA: ${{ secrets.ENTANDO_OPT_MAVEN_REPO_GA }}
       ENTANDO_BOT_TOKEN: ${{ secrets.ENTANDO_BOT_TOKEN }}
